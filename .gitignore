@@ -24,4 +24,5 @@ docs/
 all
 clean
 purge
+site
 site-det
