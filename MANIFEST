@@ -29,6 +29,8 @@ MAKE site
 	NEED man/3/${"RdKw::WwW::GenLib"}.3
 	NEED man/3/${"RdKw::WwW::SiteConf"}.3pm
 	NEED man/3/${"RdKw::WwW::SiteConf"}.3
+	NEED man/3/${"RdKw::WwW::SiteConf::App"}.3pm
+	NEED man/3/${"RdKw::WwW::SiteConf::App"}.3
 	NEED man/1/${"RdKw::WwW::SiteConf::Configure"}.1pm
 	NEED man/1/${"RdKw::WwW::SiteConf::Configure"}.1
 	NEED man/1/${"RdKw::WwW::SiteConf::Render"}.1pm
@@ -82,6 +84,8 @@ MAKE site
 	NEED dist/WwW-GenLib/0.03_00/man/3/${"RdKw::WwW::GenLib"}.3
 	NEED dist/WwW-SiteConf/0.03_00/man/3/${"RdKw::WwW::SiteConf"}.3pm
 	NEED dist/WwW-SiteConf/0.03_00/man/3/${"RdKw::WwW::SiteConf"}.3
+	NEED dist/WwW-SiteConf/0.03_00/man/3/${"RdKw::WwW::SiteConf::App"}.3pm
+	NEED dist/WwW-SiteConf/0.03_00/man/3/${"RdKw::WwW::SiteConf::App"}.3
 	NEED dist/WwW-SiteConf/0.03_00/man/1/${"RdKw::WwW::SiteConf::Configure"}.1pm
 	NEED dist/WwW-SiteConf/0.03_00/man/1/${"RdKw::WwW::SiteConf::Configure"}.1
 	NEED dist/WwW-SiteConf/0.03_00/man/1/${"RdKw::WwW::SiteConf::Render"}.1pm
@@ -167,6 +171,7 @@ MAKE site-det
 	NEED man/3/${"RdKw::WwW::GenGenLib::Template::Provider"}.html
 	NEED man/3/${"RdKw::WwW::GenLib"}.html
 	NEED man/3/${"RdKw::WwW::SiteConf"}.html
+	NEED man/3/${"RdKw::WwW::SiteConf::App"}.html
 	NEED man/1/${"RdKw::WwW::SiteConf::Configure"}.html
 	NEED man/1/${"RdKw::WwW::SiteConf::Render"}.html
 	NEED man/5/${"RdKw::WwW::SiteConf::Syntax"}.html
@@ -195,6 +200,7 @@ MAKE site-det
 	NEED dist/WwW-GenGenLib-Template-Provider/0.00_00/man/3/${"RdKw::WwW::GenGenLib::Template::Provider"}.html
 	NEED dist/WwW-GenLib/0.03_00/man/3/${"RdKw::WwW::GenLib"}.html
 	NEED dist/WwW-SiteConf/0.03_00/man/3/${"RdKw::WwW::SiteConf"}.html
+	NEED dist/WwW-SiteConf/0.03_00/man/3/${"RdKw::WwW::SiteConf::App"}.html
 	NEED dist/WwW-SiteConf/0.03_00/man/1/${"RdKw::WwW::SiteConf::Configure"}.html
 	NEED dist/WwW-SiteConf/0.03_00/man/1/${"RdKw::WwW::SiteConf::Render"}.html
 	NEED dist/WwW-SiteConf/0.03_00/man/5/${"RdKw::WwW::SiteConf::Syntax"}.html

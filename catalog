@@ -62,6 +62,7 @@ page 3pm RdKw::WwW::GenGenLib::Manifest             WwW-GenGenLib               
 page 3pm RdKw::WwW::GenGenLib::Template::Provider   WwW-GenGenLib-Template-Provider  0.00_00  template-provider/lib/RdKw/WwW/GenGenLib/Template/Provider.pm
 page 3pm RdKw::WwW::GenLib                          WwW-GenLib                       0.03_00  genlib/lib/RdKw/WwW/GenLib.pm
 page 3pm RdKw::WwW::SiteConf                        WwW-SiteConf                     0.03_00  siteconf/lib/RdKw/WwW/SiteConf.pm
+page 3pm RdKw::WwW::SiteConf::App                   WwW-SiteConf                     0.03_00  siteconf/lib/RdKw/WwW/SiteConf/App.pm
 page 1pm RdKw::WwW::SiteConf::Configure             WwW-SiteConf                     0.03_00  siteconf/lib/RdKw/WwW/SiteConf/Configure.pod
 page 1pm RdKw::WwW::SiteConf::Render                WwW-SiteConf                     0.03_00  siteconf/lib/RdKw/WwW/SiteConf/Render.pod
 page 5pm RdKw::WwW::SiteConf::Syntax                 WwW-SiteConf                     0.03_00  siteconf/lib/RdKw/WwW/SiteConf/Syntax.pod
